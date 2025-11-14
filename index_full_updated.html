@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTAGE - Аренда премиальных автомобилей</title>
+    <link rel="stylesheet" href="style_updated (1).css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>VOLTAGE</h1>
+                <p>Аренда премиальных автомобилей</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="cars.html">Автопарк</a></li>
+                    <li><a href="advantages.html">Преимущества</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="policy.html">Политика</a></li>
+                    <li><a href="navigation.html">Навигация</a></li>
+                </ul>
+            </nav>
+            <div class="header-contacts">
+                <p>+7 (495) 123-45-67</p>
+                <a href="#" class="btn">Заказать звонок</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Арендуйте премиальные автомобили <br>по лучшим ценам в Москве</h2>
+            <p>Более 100 автомобилей в наличии. Доставка в любую точку города.</p>
+            <a href="#cars" class="btn btn-large">Выбрать автомобиль</a>
+        </div>
+    </section>
+
+    <section id="cars" class="cars-section">
+        <div class="container">
+            <h2>Наш автопарк</h2>
+            <p class="section-description">Выберите автомобиль своей мечты из нашего обширного парка премиальных авто</p>
+            
+            <div class="filter-brands">
+                <button class="filter-btn active" data-brand="all">Все марки</button>
+                <button class="filter-btn" data-brand="mercedes">Mercedes</button>
+                <button class="filter-btn" data-brand="bmw">BMW</button>
+                <button class="filter-btn" data-brand="audi">Audi</button>
+                <button class="filter-btn" data-brand="porsche">Porsche</button>
+                <button class="filter-btn" data-brand="range-rover">Range Rover</button>
+                <button class="filter-btn" data-brand="lexus">Lexus</button>
+                <button class="filter-btn" data-brand="tesla">Tesla</button>
+                <button class="filter-btn" data-brand="lamborghini">Lamborghini</button>
+                <button class="filter-btn" data-brand="ferrari">Ferrari</button>
+                <button class="filter-btn" data-brand="rolls-royce">Rolls-Royce</button>
+            </div>
+            
+            <div class="cars-grid">
+                <!-- Mercedes -->
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes s-class.webp" alt="Mercedes S-Class">
+                    <div class="car-info">
+                        <h3>Mercedes S-Class</h3>
+                        <p class="price">25 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 367 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes gle.jpg" alt="Mercedes GLE">
+                    <div class="car-info">
+                        <h3>Mercedes GLE</h3>
+                        <p class="price">22 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 333 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes amg gt.webp" alt="Mercedes AMG GT">
+                    <div class="car-info">
+                        <h3>Mercedes AMG GT</h3>
+                        <p class="price">45 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 585 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedses e-class.webp" alt="Mercedes E-Class">
+                    <div class="car-info">
+                        <h3>Mercedes E-Class</h3>
+                        <p class="price">18 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 2.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 258 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes g-class.webp" alt="Mercedes G-Class">
+                    <div class="car-info">
+                        <h3>Mercedes G-Class</h3>
+                        <p class="price">50 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 421 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes cls.webp" alt="Mercedes CLS">
+                    <div class="car-info">
+                        <h3>Mercedes CLS</h3>
+                        <p class="price">28 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 367 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="mercedes">
+                    <img src="pic/mercedes sl63.webp" alt="Mercedes SL63">
+                    <div class="car-info">
+                        <h3>Mercedes SL63</h3>
+                        <p class="price">40 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.7 л</span>
+                            <span><i class="fas fa-bolt"></i> 455 л.с.</span>
+                            <span><i class="fas fa-car"></i> Кабриолет</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- BMW -->
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw 7-series.jpeg" alt="BMW 7 Series">
+                    <div class="car-info">
+                        <h3>BMW 7 Series</h3>
+                        <p class="price">24 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw x5.jpg" alt="BMW X5">
+                    <div class="car-info">
+                        <h3>BMW X5</h3>
+                        <p class="price">23 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw m5 G90.webp" alt="BMW M5 G90">
+                    <div class="car-info">
+                        <h3>BMW M5 G90</h3>
+                        <p class="price">42 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.4 л</span>
+                            <span><i class="fas fa-bolt"></i> 600 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw 8-series.jpg" alt="BMW 8 Series">
+                    <div class="car-info">
+                        <h3>BMW 8 Series</h3>
+                        <p class="price">38 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw i8.webp" alt="BMW i8">
+                    <div class="car-info">
+                        <h3>BMW i8</h3>
+                        <p class="price">50 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 1.5 л</span>
+                            <span><i class="fas fa-bolt"></i> 374 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw z4.jpg" alt="BMW Z4">
+                    <div class="car-info">
+                        <h3>BMW Z4</h3>
+                        <p class="price">30 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 2.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 258 л.с.</span>
+                            <span><i class="fas fa-car"></i> Кабриолет</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="bmw">
+                    <img src="pic/bmw x7.webp" alt="BMW X7">
+                    <div class="car-info">
+                        <h3>BMW X7</h3>
+                        <p class="price">35 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Audi -->
+                <div class="car-card" data-brand="audi">
+                    <img src="pic/audi a8.webp" alt="Audi A8">
+                    <div class="car-info">
+                        <h3>Audi A8</h3>
+                        <p class="price">26 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="audi">
+                    <img src="pic/rs7.jpg" alt="Audi RS7">
+                    <div class="car-info">
+                        <h3>Audi RS7</h3>
+                        <p class="price">46 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 640 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="audi">
+                    <img src="pic/rs6.jpg" alt="Audi RS6">
+                    <div class="car-info">
+                        <h3>Audi RS6</h3>
+                        <p class="price">44 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 630 л.с.</span>
+                            <span><i class="fas fa-car"></i> Универсал</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="audi">
+                    <img src="pic/a62022.jpg" alt="Audi A6">
+                    <div class="car-info">
+                        <h3>Audi A6</h3>
+                        <p class="price">16 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 340 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="audi">
+                    <img src="pic/s82024.jpg" alt="Audi S8">
+                    <div class="car-info">
+                        <h3>Audi S8</h3>
+                        <p class="price">30 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 571 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Porsche -->
+                <div class="car-card" data-brand="porsche">
+                    <img src="pic/porsche 911 turbo s.webp" alt="Porsche 911 Turbo S">
+                    <div class="car-info">
+                        <h3>Porsche 911 Turbo S</h3>
+                        <p class="price">65 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.8 л</span>
+                            <span><i class="fas fa-bolt"></i> 650 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="porsche">
+                    <img src="pic/911gt3rs.jpg" alt="Porsche 911 GT3 RS">
+                    <div class="car-info">
+                        <h3>Porsche 911 GT3 RS</h3>
+                        <p class="price">60 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 525 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="porsche">
+                    <img src="pic/cayenneturbogt.jpg" alt="Porsche Cayenne Turbo GT">
+                    <div class="car-info">
+                        <h3>Porsche Cayenne Turbo GT</h3>
+                        <p class="price">50 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 640 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="porsche">
+                    <img src="pic/panamera.jpg" alt="Porsche Panamera Turbo S">
+                    <div class="car-info">
+                        <h3>Porsche Panamera Turbo S</h3>
+                        <p class="price">55 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 650 л.с.</span>
+                            <span><i class="fas fa-car"></i> Лифтбек</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Range Rover -->
+                <div class="car-card" data-brand="range-rover">
+                    <img src="pic/range rover sport.webp" alt="Range Rover Sport">
+                    <div class="car-info">
+                        <h3>Range Rover Sport</h3>
+                        <p class="price">40 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 360 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="range-rover">
+                    <img src="pic/rangeroverevoque.jpg" alt="Range Rover Evoque">
+                    <div class="car-info">
+                        <h3>Range Rover Evoque</h3>
+                        <p class="price">30 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 2.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 249 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="range-rover">
+                    <img src="pic/rangerovervogue.jpg" alt="Range Rover Vogue">
+                    <div class="car-info">
+                        <h3>Range Rover Vogue</h3>
+                        <p class="price">50 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.4 л</span>
+                            <span><i class="fas fa-bolt"></i> 615 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <!-- Lexus -->
+                <div class="car-card" data-brand="lexus">
+                    <img src="pic/lexus lx700h.webp" alt="Lexus LX 700h">
+                    <div class="car-info">
+                        <h3>Lexus LX 700h</h3>
+                        <p class="price">35 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 5.7 л</span>
+                            <span><i class="fas fa-bolt"></i> 367 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="lexus">
+                    <img src="pic/lexusrx450h.jpg" alt="Lexus RX 450h">
+                    <div class="car-info">
+                        <h3>Lexus RX 450h</h3>
+                        <p class="price">25 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.5 л</span>
+                            <span><i class="fas fa-bolt"></i> 263 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="lexus">
+                    <img src="pic/lexusrcf.jpg" alt="Lexus RC F">
+                    <div class="car-info">
+                        <h3>Lexus RC F</h3>
+                        <p class="price">45 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 5.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 477 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Tesla -->
+                <div class="car-card" data-brand="tesla">
+                    <img src="pic/tesla model s.webp" alt="Tesla Model S">
+                    <div class="car-info">
+                        <h3>Tesla Model S</h3>
+                        <p class="price">30 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-bolt"></i> 670 л.с.</span>
+                            <span><i class="fas fa-charging-station"></i> 600 км</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <div class="car-card" data-brand="tesla">
+                    <img src="pic/tesla plaid.jpg" alt="Tesla Plaid">
+                    <div class="car-info">
+                        <h3>Tesla Plaid</h3>
+                        <p class="price">50 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-bolt"></i> 1020 л.с.</span>
+                            <span><i class="fas fa-charging-station"></i> 695 км</span>
+                            <span><i class="fas fa-car"></i> Лифтбек</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="tesla">
+                    <img src="pic/tesla model y.jpg" alt="Tesla Model Y">
+                    <div class="car-info">
+                        <h3>Tesla Model Y</h3>
+                        <p class="price">40 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-bolt"></i> 534 л.с.</span>
+                            <span><i class="fas fa-charging-station"></i> 514 км</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <!-- Lamborghini -->
+                <div class="car-card" data-brand="lamborghini">
+                    <img src="pic/lamborghini huracan.jpg" alt="Lamborghini Huracan">
+                    <div class="car-info">
+                        <h3>Lamborghini Huracan</h3>
+                        <p class="price">150 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 5.2 л</span>
+                            <span><i class="fas fa-bolt"></i> 640 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="lamborghini">
+                    <img src="pic/lamborghini urus.jpg" alt="Lamborghini Urus Perfomante">
+                    <div class="car-info">
+                        <h3>Lamborghini Urus Perfomante</h3>
+                        <p class="price">130 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 666 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="lamborghini">
+                    <img src="pic/lamborghini revuelto.webp" alt="Lamborghini Revuelto">
+                    <div class="car-info">
+                        <h3>Lamborghini Revuelto</h3>
+                        <p class="price">200 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 6.5 л</span>
+                            <span><i class="fas fa-bolt"></i> 1015 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="lamborghini">
+                    <img src="pic/aventador svj.jpg" alt="Lamborghini Aventador SVJ">
+                    <div class="car-info">
+                        <h3>Lamborghini Aventador SVJ</h3>
+                        <p class="price">170 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 6.5 л</span>
+                            <span><i class="fas fa-bolt"></i> 770 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Ferrari -->
+                <div class="car-card" data-brand="ferrari">
+                    <img src="pic/ferrari 488 pista.webp" alt="Ferrari 488 Pista">
+                    <div class="car-info">
+                        <h3>Ferrari 488 Pista</h3>
+                        <p class="price">170 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.9 л</span>
+                            <span><i class="fas fa-bolt"></i> 720 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <img src="pic/f90stradale.jpg" alt="Ferrari SF90 Stradale">
+                    <div class="car-info">
+                        <h3>Ferrari SF 90 Stradale</h3>
+                        <p class="price">200 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 4.0 л</span>
+                            <span><i class="fas fa-bolt"></i> 1000 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <img src="pic/f8tributo.jpg" alt="Ferrari F8 Tributo ">
+                    <div class="car-info">
+                        <h3>Ferrari F8 Tributo</h3>
+                        <p class="price">160 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 3.9 л</span>
+                            <span><i class="fas fa-bolt"></i> 720 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <img src="pic/812superfast.jpg" alt="Ferrari 812 Superfast ">
+                    <div class="car-info">
+                        <h3>Ferrari 812 Superfast</h3>
+                        <p class="price">190 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 6.5 л</span>
+                            <span><i class="fas fa-bolt"></i> 800 л.с.</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+                
+                <!-- Rolls-Royce -->
+                <div class="car-card" data-brand="rolls-royce">
+                    <img src="pic/rolce-royce ghost.jpg" alt="Rolls-Royce Ghost">
+                    <div class="car-info">
+                        <h3>Rolls-Royce Ghost</h3>
+                        <p class="price">200 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 6.8 л</span>
+                            <span><i class="fas fa-bolt"></i> 600 л.с.</span>
+                            <span><i class="fas fa-car"></i> Седан</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="rolls-royce">
+                    <img src="pic/rolce-royce cullinan.webp" alt="Rolls-Royce Ghost">
+                    <div class="car-info">
+                        <h3>Rolls-Royce Cullinan</h3>
+                        <p class="price">190 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-tachometer-alt"></i> 6.8 л</span>
+                            <span><i class="fas fa-bolt"></i> 600 л.с.</span>
+                            <span><i class="fas fa-car"></i> Внедорожник</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="rolls-royce">
+                    <img src="pic/rolce-royce spectre.jpg" alt="Rolls-Royce Spectre">
+                    <div class="car-info">
+                        <h3>Rolls-Royce Spectre</h3>
+                        <p class="price">220 000 ₽/сутки</p>
+                        <div class="car-features">
+                            <span><i class="fas fa-bolt"></i> 585 л.с.</span>
+                            <span><i class="fas fa-charging-station"></i> 530 км</span>
+                            <span><i class="fas fa-car"></i> Купе</span>
+                        </div>
+                        <button class="btn btn-small">Арендовать</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" class="advantages-section">
+        <div class="container">
+            <h2>Наши преимущества</h2>
+            <p class="section-description">Почему клиенты выбирают именно нас</p>
+            
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3>Большой автопарк</h3>
+                    <p>Более 100 премиальных автомобилей всегда в наличии. Мы регулярно обновляем наш парк.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-ruble-sign"></i>
+                    </div>
+                    <h3>Доступные цены</h3>
+                    <p>Предоставляем лучшие цены на аренду премиальных автомобилей в Москве.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Полная страховка</h3>
+                    <p>Все автомобили застрахованы по программе КАСКО. Вы можете быть спокойны.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Круглосуточная работа</h3>
+                    <p>Работаем 24/7 без выходных. Возможна срочная аренда в любое время.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Доставка авто</h3>
+                    <p>Привезем автомобиль в любую точку Москвы в течение 2 часов.</p>
+                </div>
+                
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Персональный менеджер</h3>
+                    <p>Каждому клиенту назначается персональный менеджер на весь срок аренды.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+        <div class="container">
+            <h2>Отзывы наших клиентов</h2>
+            <p class="section-description">Что говорят о нас реальные клиенты</p>
+            
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Александр">
+                        <div class="review-author">
+                            <h4>Александр</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Арендовал Mercedes S-Class на свадьбу. Все было на высшем уровне! Автомобиль в идеальном состоянии, доставили вовремя. Персональный менеджер решал все вопросы моментально. Обязательно обращусь еще!</p>
+                    </div>
+                    <div class="review-footer">
+                        <p>20 мая 2023</p>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Екатерина">
+                        <div class="review-author">
+                            <h4>Екатерина</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Брала в аренду BMW X5 для поездки за город. Очень довольна сервисом. Автомобиль чистый, с полным баком, все работает исправно. Цены действительно ниже, чем у конкурентов. Рекомендую!</p>
+                    </div>
+                    <div class="review-footer">
+                        <p>12 июня 2023</p>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Дмитрий">
+                        <div class="review-author">
+                            <h4>Дмитрий</h4>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-content">
+                        <p>Пользовался услугами несколько раз - брал Porsche 911 и Range Rover. В обоих случаях все было идеально. Особенно порадовала возможность продления аренды по телефону без лишних формальностей.</p>
+                    </div>
+                    <div class="review-footer">
+                        <p>3 июля 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="contacts-section">
+        <div class="container">
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <h2>Контакты</h2>
+                    <p>Мы всегда рады помочь вам с выбором автомобиля</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Москва, ул. Ленинградская, д. 15</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <p>+7 (495) 123-45-67</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>info@voltage.ru</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Круглосуточно, без выходных</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Остались вопросы?</h3>
+                    <p>Заполните форму и мы свяжемся с вами в течение 15 минут</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Телефон" required>
+                            <span class="error-message" id="phone-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Ваш вопрос" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-large">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Предотвращаем стандартную отправку
+            
+            // Очищаем предыдущие ошибки
+            document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+            
+            let isValid = true;
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            // Валидация имени
+            if (name === '') {
+                document.getElementById('name-error').textContent = 'Пожалуйста, введите ваше имя';
+                isValid = false;
+            }
+            
+            // Валидация телефона (простейшая проверка на наличие цифр)
+            if (phone === '') {
+                document.getElementById('phone-error').textContent = 'Пожалуйста, введите ваш телефон';
+                isValid = false;
+            } else if (!/[\d+]/.test(phone)) {
+                document.getElementById('phone-error').textContent = 'Введите корректный номер телефона';
+                isValid = false;
+            }
+            
+            // Валидация сообщения
+            if (message === '') {
+                document.getElementById('message-error').textContent = 'Пожалуйста, введите ваш вопрос';
+                isValid = false;
+            }
+            
+            // Если форма валидна, можно отправить данные (например, через fetch или AJAX)
+            if (isValid) {
+                alert('Форма успешно отправлена! Мы свяжемся с вами в течение 15 минут.');
+                this.reset(); // Очищаем форму
+            }
+        });
+    </script>
+    
+    <style>
+        .error-message {
+            color: #ff0000;
+            font-size: 12px;
+            margin-top: 5px;
+            display: block;
+        }
+    </style>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>PremiumRent</h3>
+                    <p>Аренда премиальных автомобилей в Москве. Лучшие условия и сервис для наших клиентов.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Меню</h3>
+                    <ul>
+                    <li><a href="cars.html">Автопарк</a></li>
+                    <li><a href="advantages.html">Преимущества</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="policy.html">Политика</a></li>
+                    <li><a href="navigation.html">Навигация</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const carCards = document.querySelectorAll('.car-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    const brand = this.dataset.brand;
+                    
+                    carCards.forEach(card => {
+                        const cardBrand = card.dataset.brand.toLowerCase();
+                        if (brand === 'all' || cardBrand === brand.toLowerCase()) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+<!-- Кнопка для слабовидящих -->
+<div id="accessibility-btn" onclick="toggleFontSize()">A+</div>
+
+<style>
+    #accessibility-btn {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #f1c40f;
+        color: black;
+        padding: 10px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        z-index: 9999;
+        font-weight: bold;
+    }
+    
+    /* Класс для увеличенного шрифта */
+    .large-font-mode {
+        font-size: 18px !important;
+    }
+</style>
+
+<script>
+    // Функция для переключения размера шрифта
+    function toggleFontSize() {
+        const body = document.body;
+        const btn = document.getElementById('accessibility-btn');
+        
+        if (body.classList.contains('large-font-mode')) {
+            // Если увеличенный шрифт активен - возвращаем исходный
+            body.classList.remove('large-font-mode');
+            btn.textContent = 'A+';
+        } else {
+            // Если обычный шрифт - увеличиваем
+            body.classList.add('large-font-mode');
+            btn.textContent = 'A-';
+        }
+    }
+</script>
+
+
+<!-- Мини календарь-калькулятор аренды -->
+<div id="calculator-popup">
+    <button onclick="closeCalculator()" style="float: right; background: transparent; border: none; color: white; font-size: 18px; cursor: pointer;">✕</button>
+    <p>Цена за день: <strong id="day-price">0</strong> ₽</p>
+    
+    <div style="margin: 10px 0;">
+        <label style="display: block; margin-bottom: 5px;">Дата начала аренды:</label>
+        <input type="date" id="start-date" style="width: 100%; padding: 8px; font-size: 14px; cursor: pointer;">
+    </div>
+    
+    <div style="margin: 10px 0;">
+        <label style="display: block; margin-bottom: 5px;">Дата окончания аренды:</label>
+        <input type="date" id="end-date" style="width: 100%; padding: 8px; font-size: 14px; cursor: pointer;">
+    </div>
+    
+    <p>Количество дней: <span id="days-count">0</span></p>
+    <p>Итого: <span id="calc-total">0</span> ₽</p>
+    <button class="btn btn-small" onclick="call()">Заказать звонок</button>
+</div>
+
+
+<!-- Счётчик посетителей -->
+<div id="visitor-counter">Вы посетитель №<span id="visit-number">1</span></div>
+
+<style>
+    #calculator-popup {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        background-color: #2d2d2d;
+        border: 2px solid #f78215;
+        padding: 15px;
+        border-radius: 10px;
+        display: none;
+        z-index: 9999;
+        color: white;
+        width: 280px;
+    }
+    #calculator-popup input[type="date"] {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0;
+        font-size: 14px;
+        cursor: pointer;
+    }
+    #calculator-popup button {
+        margin-top: 10px;
+    }
+    #accessibility-btn {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background-color: #f1c40f;
+        color: black;
+        padding: 10px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        z-index: 9999;
+    }
+    #visitor-counter {
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        background-color: #1a1a1a;
+        color: #ccc;
+        font-size: 12px;
+        padding: 5px 10px;
+        border-top-left-radius: 5px;
+    }
+    /* Стиль для полей даты, чтобы выглядели как кликабельные */
+    input[type="date"]::-webkit-calendar-picker-indicator {
+        opacity: 1;
+        cursor: pointer;
+    }
+    input[type="date"] {
+        -webkit-appearance: none;
+        appearance: none;
+    }
+</style>
+
+<script>
+    // Счётчик посетителей
+    let visitorCount = Math.floor(Math.random() * 500 + 100);
+    document.addEventListener("DOMContentLoaded", function() {
+        document.getElementById("visit-number").textContent = visitorCount;
+    });
+
+    // Калькулятор
+    function showCalculator(price) {
+        document.getElementById("day-price").textContent = price;
+        document.getElementById("calculator-popup").style.display = "block";
+        document.getElementById("calc-total").textContent = "0";
+        document.getElementById("days-count").textContent = "0";
+        
+        // Устанавливаем минимальную дату (сегодня)
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById("start-date").min = today;
+        document.getElementById("end-date").min = today;
+        
+        // Сбрасываем значения дат
+        document.getElementById("start-date").value = "";
+        document.getElementById("end-date").value = "";
+        
+        // Добавляем обработчики изменений дат
+        document.getElementById("start-date").onchange = calculateDays;
+        document.getElementById("end-date").onchange = calculateDays;
+        
+        // Фокус на первое поле даты при открытии
+        document.getElementById("start-date").focus();
+    }
+    
+    function calculateDays() {
+        const startDate = document.getElementById("start-date").value;
+        const endDate = document.getElementById("end-date").value;
+        
+        if (startDate && endDate) {
+            const start = new Date(startDate);
+            const end = new Date(endDate);
+            
+            // Проверяем, чтобы дата окончания была не раньше даты начала
+            if (end < start) {
+                document.getElementById("end-date").value = startDate;
+                return calculateDays();
+            }
+            
+            // Вычисляем разницу в днях
+            const diffTime = end - start;
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24)) + 1; // +1 чтобы включить оба дня
+            
+            document.getElementById("days-count").textContent = diffDays;
+            
+            // Вычисляем итоговую сумму
+            const price = parseInt(document.getElementById("day-price").textContent);
+            const total = price * diffDays;
+            document.getElementById("calc-total").textContent = total;
+        }
+    }
+    
+    function closeCalculator() {
+        document.getElementById("calculator-popup").style.display = "none";
+    }
+    
+    function call() {
+        window.location.href = "tel:+74951234567";
+    }
+
+    // Заменим все кнопки "Арендовать", чтобы они открывали калькулятор
+    document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll(".car-card .btn").forEach(btn => {
+            const priceText = btn.closest(".car-card").querySelector(".price")?.textContent || "0";
+            const price = parseInt(priceText.replace(/[^0-9]/g, ""));
+            btn.addEventListener("click", function(event) {
+                event.preventDefault();
+                showCalculator(price);
+            });
+        });
+        
+        // Добавляем обработчик клика по полям даты
+        document.querySelectorAll('input[type="date"]').forEach(input => {
+            input.addEventListener('click', function() {
+                this.showPicker();
+            });
+        });
+    });
+</script>
+</body>
+</html>

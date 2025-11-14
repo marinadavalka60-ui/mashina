@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Часто задаваемые вопросы | PremiumRent</title>
+    <link rel="stylesheet" href="style_updated (1).css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<style>
+    .faq-item {
+      border-bottom: 1px solid #ccc;
+      padding: 15px 0;
+    }
+    .faq-question {
+      cursor: pointer;
+      font-weight: bold;
+      position: relative;
+      padding-right: 25px;
+    }
+    .faq-question::after {
+      content: "+";
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 20px;
+    }
+    .faq-question.active::after {
+      content: "−";
+    }
+    .faq-answer {
+      display: none;
+      padding-top: 10px;
+      color: #ffffff;
+    }
+  </style>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index_full_updated.html"><h1>VOLTAGE</h1></a>
+                <p>Аренда премиальных автомобилей</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="cars.html">Автопарк</a></li>
+                    <li><a href="advantages.html">Преимущества</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="policy.html">Политика</a></li>
+                    <li><a href="navigation.html">Навигация</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section id="faq" style="max-width: 800px; margin: 0 auto; padding: 40px 20px;">
+  <h2 style="text-align: center; margin-bottom: 30px;">Часто задаваемые вопросы (FAQ)</h2>
+  <div class="faq-item">
+    <div class="faq-question">Какие документы нужны для аренды автомобиля?</div>
+    <div class="faq-answer">Паспорт, водительское удостоверение (категория B) и банковская карта для залога/оплаты.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Есть ли ограничения по возрасту и стажу водителя?</div>
+    <div class="faq-answer">Да, водитель должен быть старше 21 года и иметь стаж от 2 лет.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Что входит в стоимость аренды?</div>
+    <div class="faq-answer">Автомобиль, базовая страховка (ОСАГО), техническая поддержка, лимит пробега. Подробности — при бронировании.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Можно ли взять автомобиль в аренду на сутки?</div>
+    <div class="faq-answer">Да, минимальный срок аренды — 1 сутки.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Есть ли ограничение по пробегу?</div>
+    <div class="faq-answer">Да, лимит зависит от тарифа. Превышение оплачивается отдельно.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Могу ли я выезжать за пределы Москвы и области?</div>
+    <div class="faq-answer">Да, но маршрут необходимо согласовать заранее с менеджером.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Как происходит возврат автомобиля?</div>
+    <div class="faq-answer">Возврат производится в оговорённое время, на оговорённой локации, в чистом виде и с тем же уровнем топлива.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Что делать при аварии или поломке?</div>
+    <div class="faq-answer">Позвоните в нашу службу поддержки. Мы быстро организуем помощь.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Предоставляете ли вы детские кресла или навигаторы?</div>
+    <div class="faq-answer">Да, вы можете выбрать их как дополнительные опции при бронировании (оплачиваются отдельно).</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Как забронировать автомобиль?</div>
+    <div class="faq-answer">Оставьте заявку на сайте, позвоните или воспользуйтесь калькулятором аренды.</div>
+  </div>
+
+  <script>
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+        const answer = q.nextElementSibling;
+        answer.style.display = (answer.style.display === 'block') ? 'none' : 'block';
+      });
+    });
+  </script>
+</section>
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3>PremiumRent</h3>
+                    <p>Аренда премиальных автомобилей в Москве. Лучшие условия и сервис для наших клиентов.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Меню</h3>
+                    <ul>
+                    <li><a href="cars.html">Автопарк</a></li>
+                    <li><a href="advantages.html">Преимущества</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="policy.html">Политика</a></li>
+                    <li><a href="navigation.html">Навигация</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

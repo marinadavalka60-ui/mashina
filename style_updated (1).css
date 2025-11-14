@@ -1,0 +1,619 @@
+/* Общие стили */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #e74c3c;
+    --accent-color: #f1c40f;
+    --dark-bg: #1a1a1a;
+    --dark-card: #2d2d2d;
+    --dark-text: #e0e0e0;
+    --dark-border: #444;
+    --light-gray: #95a5a6;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: var(--dark-text);
+    background-color: var(--dark-bg);
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 80px 0;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-align: center;
+    color: var(--white);
+}
+
+.section-description {
+    text-align: center;
+    color: var(--light-gray);
+    margin-bottom: 50px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #c0392b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-large {
+    padding: 15px 35px;
+    font-size: 18px;
+}
+
+.btn-small {
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+/* Шапка */
+header {
+    background-color: var(--dark-card);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.logo h1 span {
+    color: var(--primary-color);
+}
+
+.logo p {
+    color: var(--light-gray);
+    font-size: 14px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    list-style: none;
+    justify-content: space-between;
+}
+
+nav ul li {
+    margin-left: 18px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+.header-contacts p {
+    color: var(--white);
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-align: right;
+}
+
+/* Герой секция */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('pic/6C54AC60-5D4D-4ECF-98FC-F276C17E0FD7\ \(1\).jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: var(--light-gray);
+}
+
+/* Фильтры по брендам */
+.filter-brands {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: var(--dark-card);
+    color: var(--white);
+    border: 1px solid var(--dark-border);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.filter-btn.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Сетка автомобилей */
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+
+/* Обновленные стили для карточек автомобилей */
+.car-card {
+    background-color: #3b3b3b;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    width: 350px;
+    height: 420px;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Контейнер для изображения с фиксированными размерами */
+.car-image-container {
+    width: 100%;
+    height: 200px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+/* Фиксированный размер изображений с центрированием */
+.car-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Запрет на растяжение */
+.car-image-container img {
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.car-image-container:hover img {
+    transform: scale(1.05);
+}
+
+/* Характеристики */
+.car-features {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+}
+
+.car-features span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Кнопка */
+.car-card .rent-button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.car-card .rent-button:hover {
+    background-color: darkred;
+}
+
+/* Название и цена */
+.car-title {
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.car-price {
+    color: white;
+    font-size: 14px;
+}
+
+
+/* Для более широких экранов - увеличиваем ширину карточек */
+@media (min-width: 1700px) {
+    .cars-grid {
+        grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    }
+    
+    .car-card {
+        max-width: 380px;
+    }
+    
+    .car-image-container {
+        height: 200px;
+    }
+}
+
+/* Преимущества */
+.advantages-section {
+    background-color: var(--dark-card);
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.advantage-card {
+    background-color: var(--dark-bg);
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    max-width: 350px;
+}
+
+.advantage-card:hover {
+    transform: translateY(-10px);
+}
+
+.advantage-icon {
+    width: 70px;
+    height: 70px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 30px;
+    color: var(--white);
+}
+
+.advantage-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--white);
+}
+
+.advantage-card p {
+    color: var(--light-gray);
+}
+
+/* Отзывы */
+.reviews-slider {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding: 20px 0;
+    scrollbar-width: none;
+}
+
+.reviews-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.review-card {
+    background-color: var(--dark-card);
+    padding: 25px;
+    border-radius: 8px;
+    min-width: 300px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.review-header img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.review-author h4 {
+    font-size: 18px;
+    color: var(--white);
+}
+
+.review-rating {
+    color: var(--accent-color);
+    margin-top: 5px;
+}
+
+.review-content p {
+    color: var(--light-gray);
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.review-footer p {
+    color: var(--light-gray);
+    font-size: 14px;
+    text-align: right;
+}
+
+/* Контакты */
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    align-items: center;
+}
+
+.contacts-info h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.contacts-info p {
+    color: var(--light-gray);
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact-item i {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--white);
+}
+
+.contact-form {
+    background-color: var(--dark-card);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: var(--white);
+}
+
+.contact-form p {
+    color: var(--light-gray);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--dark-bg);
+    border: 1px solid var(--dark-border);
+    border-radius: 4px;
+    color: var(--white);
+    font-size: 16px;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* Подвал */
+footer {
+    background-color: var(--dark-card);
+    padding: 50px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-about h3 {
+    font-size: 24px;
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.footer-about p {
+    color: var(--light-gray);
+    margin-bottom: 20px;
+}
+
+.footer-links h3 {
+    font-size: 24px;
+    color: var(--white);
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: var(--light-gray);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-border);
+    color: var(--light-gray);
+    font-size: 14px;
+}
+
+.footer-bottom a {
+    color: var(--light-gray);
+    text-decoration: none;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: var(--primary-color);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        margin: 20px 0;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 0 10px;
+    }
+    
+    .header-contacts {
+        text-align: center;
+    }
+    
+    .hero h2 {
+        font-size: 36px;
+    }
+    
+    .hero p {
+        font-size: 18px;
+    }
+    
+    section {
+        padding: 60px 0;
+    }
+    
+    h2 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .filter-brands {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+
+.car-card button {
+    margin-top: auto;
+    margin-bottom: 10px;
+}
